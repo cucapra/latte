@@ -5,10 +5,10 @@ title = "Call for Papers"
 
 LATTE is a venue for discussion, debate, and brainstorming at the intersection of hardware acceleration and programming languages research. The core mission is to bring ideas we love from software programming languages and tools to the world of hardware design.
 
-Submit your **2-page position paper** via [HotCRP][hotcrp].
+Submit your **2 or 3 page position paper** via [HotCRP][hotcrp].
 Important dates:
 
-- Paper submission: **February 10, 2027, AoE** (tentative)
+- Paper submission: **February 3, 2027, AoE** (tentative)
 - Author Notification: **February 28, 2027** (tentative)
 - Workshop: **April 11 or 12, 2027**
 
@@ -38,7 +38,7 @@ LATTE solicits two categories of papers:
   - Demonstrations of real systems (to be shown off in a live demo at the workshop)
   - Overviews of open-source projects, even when the novelty with respect to proprietary alternatives is limited
   
-2. Longer summary papers of finished and/or already published research that the authors would like to present for discussion at the workshop. These will be held to a higher acceptance bar than short papers, but will be allocated a longer talk during the workshop. We also welcome submissions in this category on work that is still in-progress, but would like to have a longer discussion slot on the day of the workshop, in exchange for accepting the higher acceptance bar.
+2. Longer summary papers of finished and/or already published research that the authors would like to present for discussion at the workshop. These will be held to a higher acceptance bar than short papers, but will be allocated a longer talk during the workshop. We also welcome submissions in this category on work that is still in-progress, but would like to have a longer discussion slot on the day of the workshop, in exchange for accepting the higher acceptance bar. Longer submissions, as with shorter ones, are expected to focus on discussion. The difference will lie in the depth of the presentation, allowing for the discussion topics more focused and concrete.
 
 ### Position Papers
 
@@ -74,7 +74,12 @@ Remember that the goal at LATTE is to stimulate discussion, not to disseminate f
 So don't be afraid to write up half-baked ideas and in-progress work: it's OK if your submission has zero bar charts, for example.
 
 **Short vs. Long submissions.**
-Accepted papers get a short or long talk slot, depending on the category and scheduling, and may get 1-2 extra pages. Both categories should follow the themes and guidelines above. The goal is to stimulate a good discussion during the workshop.
+Short papers are expected to be submitted with a maximum page count of 2 pages excluding references. Long papers are allowed one extra page in order to account for the more rigorous presentation. Accepted papers get a short or long talk slot, depending on the category and scheduling, and _may_ get one extra page to account for reviews. Both categories should follow the themes and guidelines above. The goal in both categories is to stimulate a good discussion during the workshop.
+
+_Submission Length Summary:_  
+
+- Short paper: **2 pages excluding references**.
+- Long paper: **3 pages excluding references**.
 
 For examples of past position papers, consider looking at the programs for [LATTE ’26][latte-26], [LATTE ’25][latte-25], [LATTE ’24][latte-24], [’23][latte-23], [’22][latte-22], and [’21][latte-21].
 
