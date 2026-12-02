@@ -10,7 +10,7 @@ LATTE is a hybrid workshop; please consider attending either in person (in Herak
 * To attend in person, register to attend ASPLOS workshops.
   (We will share a link once it's available.)
 * To attend virtually, no conference registration is required.
-  Please [sign up using the Zoom form that will be made available here soon][zoom] to receive a link to join.
+  Please [sign up using the Zoom form][zoom] to receive a link to join.
 
 [zoom]:https://cornell.zoom.us/meeting/register/f4tCw8FjRsi8EN8PVs2I7A
 
