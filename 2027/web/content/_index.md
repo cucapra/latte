@@ -7,11 +7,12 @@ LATTE is a venue for discussion, debate, and brainstorming at the intersection o
 
 LATTE is a hybrid workshop; please consider attending either in person (in Heraklion, Greece, co-located with [ASPLOS][]) or virtually (on Zoom). LATTE will be held on April 11 or 12, 2027.
 
-* To attend in person, [register to attend ASPLOS workshops (we will share a link once it's available)][asplos-reg].
-* To attend virtually, no conference registration is required. Please [sign up using the Zoom form that will be made available here soon][zoom] to receive a link to join.
+* To attend in person, register to attend ASPLOS workshops.
+  (We will share a link once it's available.)
+* To attend virtually, no conference registration is required.
+  Please [sign up using the Zoom form that will be made available here soon][zoom] to receive a link to join.
 
-[asplos-reg]:
-[zoom]:
+[zoom]:https://cornell.zoom.us/meeting/register/f4tCw8FjRsi8EN8PVs2I7A
 
 ## LATTE Matrix Chat
 
@@ -20,9 +21,10 @@ main LATTE event. [Join it here][matrix]. Any vaguely LATTE-related discussion
 is encouraged! Showcase cool projects you built, discuss new ideas or problems
 you've run into, or just hang out with the community.
 
+<!--
 ## Program
+-->
 
-The program will be made available once the papers have been selected.
 <!-- All times are in Heraklion time (Eastern European Summer Time (EEST) / UTC+3) on April 11 or 12.
 Click the time in the left-hand column to see it in your time zone. -->
 <!-- 
