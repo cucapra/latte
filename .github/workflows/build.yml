@@ -10,12 +10,12 @@ jobs:
         with:
           tool: zola@0.21.0
       - uses: actions/checkout@v4
-      - run: "make -C 2026"
+      - run: "make -C 2027"
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
           name: www
-          path: 2026/web/public
+          path: 2027/web/public
   deploy:
     needs: build
     runs-on: ubuntu-latest
@@ -39,7 +39,7 @@ jobs:
           DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
           DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
           DEPLOY_SRC: ./www/
-          DEPLOY_DEST: coursewww/capra.cs.cornell.edu/htdocs/latte26
+          DEPLOY_DEST: coursewww/capra.cs.cornell.edu/htdocs/latte27
         run: |
           echo "$DEPLOY_KEY" > pk
           echo "$DEPLOY_KNOWN_HOSTS" > kh

@@ -1,4 +1,4 @@
-base_url = "https://capra.cs.cornell.edu/latte26/"
+base_url = "https://capra.cs.cornell.edu/latte27/"
 compile_sass = false
 build_search_index = false
 
@@ -7,4 +7,4 @@ build_search_index = false
 internal_level = "warn"
 
 [extra]
-title = "LATTE ’26"
+title = "LATTE ’27"
